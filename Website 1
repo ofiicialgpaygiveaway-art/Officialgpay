@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Walter Lisa - Professional Portfolio Manager specializing in Forex and Cryptocurrency. AI-driven strategies with disciplined risk management for consistent long-term capital growth.">
+    <meta name="keywords" content="Walter Lisa, forex portfolio manager, crypto strategist, AI trading, risk management, portfolio management">
+    <title>Walter Lisa | Portfolio Manager • Forex & Crypto Strategist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.9)), 
+                        url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+        }
+        .photo-bg {
+            background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+
+    <!-- Hero -->
+    <section class="hero-bg min-h-screen flex items-center justify-center text-center px-6 relative">
+        <div class="max-w-4xl mx-auto">
+            <div class="w-48 h-48 mx-auto mb-8 rounded-full overflow-hidden border-4 border-emerald-500 shadow-2xl photo-bg"></div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">Walter Lisa</h1>
+            <p class="text-2xl md:text-4xl text-emerald-400 font-medium mb-6">Portfolio Manager • Forex & Crypto Strategist</p>
+            <p class="text-xl max-w-2xl mx-auto mb-10">Structured portfolio management with disciplined risk control and long-term capital growth.</p>
+            <a href="#contact" class="inline-block bg-emerald-500 hover:bg-emerald-600 text-black font-semibold px-10 py-4 rounded-full text-lg transition">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 px-6 bg-zinc-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">About Walter Lisa</h2>
+            <div class="prose prose-invert max-w-none text-lg leading-relaxed">
+                <p>Walter Lisa is a portfolio manager specializing in forex and cryptocurrency markets. She combines engineering-driven analysis, executive business leadership, and disciplined risk management to build portfolios focused on consistent, risk-adjusted performance.</p>
+                <p>Through her affiliate company, she leverages AI-driven trading strategies designed to identify high-probability market opportunities. These systems aim to optimize returns and have historically generated strong monthly performance, with some strategies achieving up to 40% under favorable market conditions.</p>
+                <p>By integrating quantitative modeling, macroeconomic insight, and strategic oversight, Walter Lisa navigates market volatility with precision while maintaining a focus on capital preservation. Committed to transparency and professionalism, her technology-driven investment approach empowers investors with a systematic, disciplined path to long-term growth.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trading Philosophy -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Trading Philosophy</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-zinc-900 p-8 rounded-2xl flex items-start gap-4"><i class="fas fa-shield-alt text-emerald-400 text-3xl mt-1"></i><div><p class="font-semibold text-xl">Risk management first, capital preservation</p></div></div>
+                <div class="bg-zinc-900 p-8 rounded-2xl flex items-start gap-4"><i class="fas fa-robot text-emerald-400 text-3xl mt-1"></i><div><p class="font-semibold text-xl">Structured, AI-enhanced trade execution</p></div></div>
+                <div class="bg-zinc-900 p-8 rounded-2xl flex items-start gap-4"><i class="fas fa-chart-line text-emerald-400 text-3xl mt-1"></i><div><p class="font-semibold text-xl">Quantitative & macro-driven analysis</p></div></div>
+                <div class="bg-zinc-900 p-8 rounded-2xl flex items-start gap-4"><i class="fas fa-clock text-emerald-400 text-3xl mt-1"></i><div><p class="font-semibold text-xl">Long-term, disciplined portfolio growth</p></div></div>
+                <div class="bg-zinc-900 p-8 rounded-2xl flex items-start gap-4 md:col-span-2"><i class="fas fa-eye text-emerald-400 text-3xl mt-1"></i><div><p class="font-semibold text-xl">Transparency and investor empowerment</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Performance -->
+    <section class="py-20 px-6 bg-zinc-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Portfolio Performance</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="bg-black p-10 rounded-3xl">
+                    <p class="text-6xl font-bold text-emerald-400 mb-2">25%</p>
+                    <p class="text-zinc-400">Average ROI</p>
+                </div>
+                <div class="bg-black p-10 rounded-3xl">
+                    <p class="text-6xl font-bold text-emerald-400 mb-2">283</p>
+                    <p class="text-zinc-400">Trades Managed</p>
+                </div>
+                <div class="bg-black p-10 rounded-3xl">
+                    <p class="text-6xl font-bold text-emerald-400 mb-2">283</p>
+                    <p class="text-zinc-400">Clients</p>
+                </div>
+            </div>
+            <p class="text-center mt-12 text-zinc-400 text-lg">Historical Performance (2025) — Data coming soon</p>
+        </div>
+    </section>
+
+    <!-- Live Market Analysis -->
+    <section class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-center">Live Market Analysis</h2>
+            <p class="text-center text-zinc-400 mb-10">Real-time Forex & Crypto Markets • BTC/USD • EUR/USD • XAU/USD • Data provided by TradingView</p>
+            <div class="bg-zinc-900 rounded-3xl overflow-hidden shadow-2xl">
+                <iframe src="https://www.tradingview.com/widgetembed/?symbol=BINANCE:BTCUSDT&amp;interval=15&amp;theme=dark&amp;style=1&amp;locale=en" width="100%" height="600" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="text-center mt-8">
+                <a href="https://www.tradingview.com/" target="_blank" class="text-emerald-400 hover:underline">View Advanced Charts on TradingView →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-6 bg-zinc-900">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-12">Contact</h2>
+            <p class="text-xl mb-10">Ready to discuss your portfolio or investment goals?</p>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-12">
+                <a href="https://wa.me/234" class="block bg-emerald-600 hover:bg-emerald-700 p-8 rounded-3xl text-left flex items-center gap-6 text-xl transition">
+                    <i class="fab fa-whatsapp text-5xl"></i>
+                    <div>
+                        <p class="font-semibold">WhatsApp</p>
+                        <p class="text-emerald-300">Chat instantly</p>
+                    </div>
+                </a>
+                <a href="mailto:info@walterlisa.com" class="block bg-zinc-800 hover:bg-zinc-700 p-8 rounded-3xl text-left flex items-center gap-6 text-xl transition">
+                    <i class="fas fa-envelope text-5xl"></i>
+                    <div>
+                        <p class="font-semibold">Email</p>
+                        <p class="text-emerald-300">info@walterlisa.com</p>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contact-form" class="space-y-6 text-left max-w-md mx-auto">
+                <input type="text" id="name" placeholder="Your Name" required class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-emerald-500">
+                <input type="email" id="email" placeholder="Your Email" required class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-emerald-500">
+                <textarea id="message" rows="5" placeholder="Your Message" required class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-emerald-500"></textarea>
+                <button type="submit" id="submit-btn" class="w-full bg-emerald-500 hover:bg-emerald-600 text-black font-semibold py-4 rounded-2xl transition flex items-center justify-center gap-2">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+                <p id="status" class="text-emerald-400 text-center"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-center border-t border-zinc-800 text-sm">
+        <p>&copy; 2026 Walter Lisa • Portfolio Manager. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Tailwind script already loaded via CDN
+
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submit-btn');
+            const status = document.getElementById('status');
+            
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            btn.disabled = true;
+
+            // Simulate sending (replace with EmailJS or your backend later)
+            setTimeout(() => {
+                status.textContent = 'Message sent successfully! (Demo)';
+                e.target.reset();
+                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+                btn.disabled = false;
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
